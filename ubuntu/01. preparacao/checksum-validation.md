@@ -28,11 +28,11 @@ Get-FileHash C:\Users\bruno.cintra\Downloads\ubuntu-26.04.1-desktop-amd64.iso
 
 ### Resultado da validação
 
-- **Hash local:** [601E30FBF5D97759367C632E2C33630665039B7E2158FD068403DA3CCF1BDA1F]
-- **Hash oficial:** [601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f] 
-- **Resultado:** [Integridade validada]
+- **Hash local:** 601E30FBF5D97759367C632E2C33630665039B7E2158FD068403DA3CCF1BDA1F
+- **Hash oficial:** 601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f
+- **Resultado:** Integridade validada
 
-**Conclusão:** [A comparação entre os valores obtidos apresentou correspondência entre o hash calculado localmente e o hash oficial disponibilizado pelo fabricante.]
+**Conclusão:** A comparação entre os valores obtidos apresentou correspondência entre o hash calculado localmente e o hash oficial disponibilizado pelo fabricante.
 
 ## 3. Evidências
 
